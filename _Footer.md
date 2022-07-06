@@ -1,0 +1,1 @@
+Hostname Patcher by [Giorgio Bellisario](https://github.com/Bellisario), released under [MIT License](https://github.com/Bellisario/hostname-patcher/blob/master/LICENSE)
